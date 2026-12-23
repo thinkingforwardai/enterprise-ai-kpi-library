@@ -23,7 +23,6 @@ Manual chart coding lags behind discharges, inflating DNFB days while missing sp
 
 - Owner — VP Revenue Cycle
 - Track — Denial rate & net revenue capture
-- Verify — Compare specialty denial rates, DNFB days and net collected cash per encounter against non-pilot specialties.
 - Protect — Anti-upcoding compliance (mandatory verbatim text span per code) and HIPAA/GDPR Article 9 zero-retention VPC.
 
 ### [Prior authorisation & denial appeals](https://thinkingforward.ai/healthcare/prior-auth.md)
@@ -32,7 +31,6 @@ Fragmented payer rules force RCM teams to assemble medical-necessity evidence ma
 
 - Owner — Director of Patient Access / RCM
 - Track — Prior-auth turnaround & AR days
-- Verify — Track actual appeal overturn cash collected, reduced AR days and avoided external RCM agency fees.
 - Protect — Zero unverified clinical claims in payer letters and strict PHI access logging.
 
 ### [Nurse roster & float-pool optimisation](https://thinkingforward.ai/healthcare/nurse-rostering.md)
@@ -41,7 +39,6 @@ Last-minute rota changes can increase reliance on agency staff and overtime.
 
 - Owner — Chief Nursing Officer
 - Track — Agency & overtime labour cost
-- Verify — Reconcile paid agency invoices and overtime hours against comparable historical occupancy months.
 - Protect — Mandatory safe nurse-to-patient ratios, union shift fairness and unit manager approval.
 
 ### [Surgical preference-card & supply analytics](https://thinkingforward.ai/healthcare/implant-supply.md)
@@ -50,7 +47,6 @@ Wide surgeon-by-surgeon variation in high-cost implants and opened-unused trays 
 
 - Owner — VP Supply Chain / Chief of Surgery
 - Track — Supply cost per surgical case
-- Verify — Verify lower paid implant invoice unit prices and reduced opened-unused tray waste per comparable DRG.
 - Protect — Clinical autonomy for complex anatomies and transparent peer-reviewed outcome data.
 
 [KPIs by role](https://thinkingforward.ai/healthcare/kpis.md) · [Pilot economics](https://thinkingforward.ai/healthcare/value-case.md)

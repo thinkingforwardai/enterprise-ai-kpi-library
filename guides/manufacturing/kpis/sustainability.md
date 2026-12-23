@@ -17,7 +17,6 @@ Compressors run unloaded during shift changes while the team still needs to prot
 
 - Owner — Energy manager
 - Track — Energy intensity
-- Verify — Price the measured kWh reduction using the variable tariff at comparable output. Record one saving for the circuit and period.
 - Protect — Minimum pressure and production output. A shared meter must not hide another line’s demand.
 
 [KPIs by role](https://thinkingforward.ai/manufacturing/kpis.md) · [Pilot economics](https://thinkingforward.ai/manufacturing/value-case.md)

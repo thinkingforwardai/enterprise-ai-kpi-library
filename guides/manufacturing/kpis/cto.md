@@ -23,7 +23,6 @@ A customer returns a change pack because evidence is missing. Engineers repeat t
 
 - Owner — Engineering manager
 - Track — Change-pack lead time
-- Verify — Count lower overtime or contractor expense. Freed hours alone do not automatically improve the P&L.
 - Protect — Submission quality. Every signature and record must match the submitted revision.
 
 [KPIs by role](https://thinkingforward.ai/manufacturing/kpis.md) · [Pilot economics](https://thinkingforward.ai/manufacturing/value-case.md)

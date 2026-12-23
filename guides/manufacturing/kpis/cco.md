@@ -24,7 +24,6 @@ Estimators search old drawings while the customer waits. Some requests expire be
 
 - Owner — Sales director
 - Track — Sales win rate
-- Verify — Track quote turnaround, closed-bid win rate and margin. Recognise additional value when won orders are shipped.
 - Protect — Gross margin and drawing confidentiality. Faster quoting must not lower the price floor.
 
 [KPIs by role](https://thinkingforward.ai/manufacturing/kpis.md) · [Pilot economics](https://thinkingforward.ai/manufacturing/value-case.md)

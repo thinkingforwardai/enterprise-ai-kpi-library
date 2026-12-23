@@ -30,7 +30,6 @@ Ballooning virtual data rooms force associates into exhaustive manual document r
 
 - Owner — Head of M&A / Transaction Services
 - Track — Fixed-fee realization % & review hours
-- Verify — Compare engagement realization %, associate hours per 1,000 pages and partner review rework against historical deals.
 - Protect — Zero data retention, strict per-matter data isolation and mandatory senior associate review of all flagged clauses.
 
 ### [Citation-locked legal & advisory drafting](https://thinkingforward.ai/professional-services/citation-drafting.md)
@@ -39,7 +38,6 @@ Drafting from scratch slows delivery while unguarded consumer chatbots create ha
 
 - Owner — Head of Practice / Knowledge Management
 - Track — Draft turnaround & senior rework hours
-- Verify — Measure senior partner revision hours and fixed-fee margin on drafted deliverables.
 - Protect — Deterministic citation-verification gate rejecting any unverified reference; private zero-retention VPC hosting.
 
 ### [Global skills matching & bench optimisation](https://thinkingforward.ai/professional-services/resource-staffing.md)
@@ -48,7 +46,6 @@ Informal partner staffing networks leave high-cost specialists sitting on the be
 
 - Owner — Head of Resource Management
 - Track — Chargeable utilisation % & bench cost
-- Verify — Measure chargeable utilisation lift (each +1 pp directly boosts firm EBITDA) and reduction in contractor backfill.
 - Protect — EU AI Act Annex III / HR transparency compliance: advisory matching only, human staffing managers decide.
 
 ### [Playbook-driven contract review & redlining](https://thinkingforward.ai/professional-services/contract-redline.md)
@@ -57,7 +54,6 @@ High-volume NDAs, MSAs, DPAs and commercial leases clog mid-level associates wit
 
 - Owner — Commercial Practice / Managed Legal Lead
 - Track — Turnaround hours & fixed-fee unit cost
-- Verify — Measure associate minutes per contract and margin per agreement on fixed-fee commercial panels.
 - Protect — Native Word tracked changes with clause rationale; lawyer approves every redline before sending to counterparty.
 
 [KPIs by role](https://thinkingforward.ai/professional-services/kpis.md) · [Pilot economics](https://thinkingforward.ai/professional-services/value-case.md)

@@ -21,7 +21,6 @@ Clinicians spend hours charting during and after clinics, driving exhaustion, de
 
 - Owner — Chief Medical Information Officer
 - Track — Documentation time & after-hours work
-- Verify — Separate physician hours saved (capacity/retention) from cash captured via higher visit volume or lower coding denials.
 - Protect — Patient audio zero-retention, local-language clinical accuracy and mandatory physician co-signature.
 
 ### [Nurse roster & float-pool optimisation](https://thinkingforward.ai/healthcare/nurse-rostering.md)
@@ -30,7 +29,6 @@ Last-minute rota changes can increase reliance on agency staff and overtime.
 
 - Owner — Chief Nursing Officer
 - Track — Agency & overtime labour cost
-- Verify — Reconcile paid agency invoices and overtime hours against comparable historical occupancy months.
 - Protect — Mandatory safe nurse-to-patient ratios, union shift fairness and unit manager approval.
 
 ### [Radiology & pathology triage (2nd reader)](https://thinkingforward.ai/healthcare/radiology-triage.md)
@@ -39,7 +37,6 @@ Rising CT, X-ray and biopsy volumes bury time-critical acute findings (bleeds, e
 
 - Owner — Chair of Radiology / Pathology
 - Track — Critical diagnostic TAT
-- Verify — Measure time-to-notification on acute findings and radiologist reporting throughput without rising false positives.
 - Protect — Strict EU MDR Class IIa/IIb & FDA 510(k) regulatory clearance, local scanner calibration and alert-fatigue caps.
 
 [KPIs by role](https://thinkingforward.ai/healthcare/kpis.md) · [Pilot economics](https://thinkingforward.ai/healthcare/value-case.md)

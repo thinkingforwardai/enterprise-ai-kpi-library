@@ -45,4 +45,9 @@ Record the period, denominator, exclusions and decision owner before using a def
 
 [Interactive report](https://thinkingforward.ai/value-2027/) · [PDF](https://thinkingforward.ai/value-2027/playbook.pdf) · [Hugging Face](https://huggingface.co/datasets/jpolec/enterprise-ai-value-index-2027) · [Kaggle](https://www.kaggle.com/datasets/jakubpolec/enterprise-ai-value-index-2027)
 
-[Citation](CITATION.cff) · [BibTeX](CITATION.bib) · [MIT](LICENSE) for original repository material. External works retain their own terms.
+[Citation](CITATION.cff) · [BibTeX](CITATION.bib) · [Python reference](https://github.com/thinkingforwardai/ai-value-index)
+
+
+## Reuse
+
+© 2026 Thinking Forward. This 2027.1 edition licenses original data and publications under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). You may reuse and adapt them commercially with attribution, a license link and an indication of changes. Retain the source URL for each workflow. Code uses the [MIT license](LICENSE). Earlier releases retain their original terms. No rights to unpublished internal materials are granted.

@@ -23,7 +23,6 @@ Blanket end-of-season percentage cuts discount strong styles unnecessarily while
 
 - Owner — Head of Pricing / Chief Merchant
 - Track — Gross margin after markdowns
-- Verify — Compare realized gross margin dollars and residual stock value against matched control stores after full-price and clearance periods.
 - Protect — EU Omnibus 30-day lowest prior price compliance, brand price perception and contractual MAP floors.
 
 ### [Promotional & trade-spend elasticity](https://thinkingforward.ai/retail-ecommerce/promotions.md)
@@ -32,7 +31,6 @@ Headline promo sales look strong while halo, forward-buying and brand cannibalis
 
 - Owner — Commercial Director
 - Track — Net promotional margin
-- Verify — Measure net category gross margin plus supplier funding recovery against prior comparable promotional periods.
 - Protect — Traffic-driving KVI (known value item) price image and joint vendor trading agreements.
 
 ### [Localized assortment & clustering](https://thinkingforward.ai/retail-ecommerce/assortment.md)
@@ -41,7 +39,6 @@ Chain-wide range templates force urban convenience stores and suburban flagships
 
 - Owner — Head of Merchandising
 - Track — Sales per square metre
-- Verify — Compare LFL sales, gross margin per linear metre and slow-mover write-offs against unchanged control clusters.
 - Protect — Supplier minimum order quantities (MOQs) and distribution-centre slotting complexity.
 
 ### [Product catalog enrichment (GenAI)](https://thinkingforward.ai/retail-ecommerce/catalog.md)
@@ -50,7 +47,6 @@ Merchandisers spend weeks rekeying inconsistent supplier files, writing localize
 
 - Owner — Head of Catalog Operations
 - Track — Time-to-site & catalog cost
-- Verify — Measure lower agency/catalog ops spend directly and track incremental full-price selling days gained.
 - Protect — Regulated product data (food allergens, cosmetics ingredients, electronics safety) via mandatory human sign-off.
 
 [KPIs by role](https://thinkingforward.ai/retail-ecommerce/kpis.md) · [Pilot economics](https://thinkingforward.ai/retail-ecommerce/value-case.md)

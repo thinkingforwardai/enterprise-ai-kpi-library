@@ -27,7 +27,6 @@ Manual extraction of bylaws, registry filings and complex UBO hierarchies delays
 
 - Owner — Head of Client Onboarding
 - Track — Onboarding turnaround & STP rate
-- Verify — Measure active analyst minutes per cleared file, BPO spend reduction and drop in abandoned corporate applications.
 - Protect — Zero PII leakage outside sovereign VPC and mandatory human disposition on high-risk jurisdictions.
 
 ### [Commercial & SME credit memo drafting](https://thinkingforward.ai/financial-services/credit-memo.md)
@@ -36,7 +35,6 @@ Analysts spend days re-keying PDF balance sheets and tax filings into credit com
 
 - Owner — Head of Corporate / SME Banking
 - Track — Time-to-yes & RM deal capacity
-- Verify — Track analyst hours saved, time-to-yes compression and incremental funded loan volume at constant credit risk.
 - Protect — Deterministic numerical spreading (zero LLM arithmetic on financial ratios) and strict human credit approval.
 
 ### [P&C claims triage, leakage & STP](https://thinkingforward.ai/financial-services/claims-stp.md)
@@ -45,7 +43,6 @@ Manual FNOL intake and unverified repair invoices lengthen claim cycles while pa
 
 - Owner — Chief Claims Officer
 - Track — Loss ratio & LAE
-- Verify — Compare average indemnity cost, leakage recoveries and adjuster LAE per claim against control cohorts.
 - Protect — Policyholder fairness, transparent human escalation on disputed estimates and anti-fraud audit trails.
 
 [KPIs by role](https://thinkingforward.ai/financial-services/kpis.md) · [Pilot economics](https://thinkingforward.ai/financial-services/value-case.md)

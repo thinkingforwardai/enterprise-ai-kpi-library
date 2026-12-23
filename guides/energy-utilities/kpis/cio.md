@@ -16,7 +16,6 @@ Tariff migrations, smart-meter discrepancies and outage surges create costly cal
 
 - Owner — VP Customer Operations
 - Track — Cost-to-serve & first-contact resolution
-- Verify — Verify average handle time, repeat-contact rate and contact-centre staffing savings.
 - Protect — Strict deterministic refund caps, mandatory regulatory phrasing and instant warm handoff for vulnerable households.
 
 ### [DER interconnection & hosting-capacity intake](https://thinkingforward.ai/energy-utilities/der-interconnection.md)
@@ -25,7 +24,6 @@ Surging PV, BESS and EV-charger connection requests bog down planning engineers 
 
 - Owner — Head of Grid Planning
 - Track — Queue cycle time & planner throughput
-- Verify — Track days from submission to engineering offer and planner hours saved per 100 requests.
 - Protect — Deterministic power-flow engines (PowerFactory/PSS®E) remain sole authority for protection and thermal limits.
 
 ### [Regulatory, tariff & field SOP copilot](https://thinkingforward.ai/energy-utilities/regulatory-copilot.md)
@@ -34,7 +32,6 @@ Grid codes, NIS2 security directives, environmental permits and field switching 
 
 - Owner — Head of Regulatory Affairs / HSE
 - Track — Filing cycle time & audit readiness
-- Verify — Measure time spent preparing regulatory responses and zero citation errors in blind HSE reviews.
 - Protect — Strict document-version gating (superseded SOPs automatically excluded) and mandatory verbatim source citations.
 
 [KPIs by role](https://thinkingforward.ai/energy-utilities/kpis.md) · [Pilot economics](https://thinkingforward.ai/energy-utilities/value-case.md)

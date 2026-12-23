@@ -16,7 +16,6 @@ Static carrier ETAs hide port congestion and transit delays until container free
 
 - Owner — Head of Control Tower
 - Track — D&D spend & OTIF delivery %
-- Verify — Reconcile monthly carrier detention/demurrage invoices and retail OTIF chargebacks pre vs post.
 - Protect — Alert throttling so control-tower teams only see actionable exceptions above agreed delay thresholds.
 
 ### [Customs IDP & automated freight audit](https://thinkingforward.ai/logistics-supply-chain/customs-freight-audit.md)
@@ -25,7 +24,6 @@ Re-entering invoice and shipment data slows clearance and makes billing discrepa
 
 - Owner — Head of Customs / Freight AP
 - Track — Clearance cycle time & recovered overcharges
-- Verify — Count verified carrier credit notes collected and brokerage FTE hours reallocated.
 - Protect — Licensed customs broker approval for flagged HS/dual-use items; deterministic math for invoice variance checks.
 
 ### [Shipper WISMO & freight claims triage](https://thinkingforward.ai/logistics-supply-chain/claims-cx.md)
@@ -34,7 +32,6 @@ Support teams repeatedly look up shipment status and assemble proof of delivery 
 
 - Owner — Director of Shipper Operations
 - Track — Tickets/shipment & claim cycle time
-- Verify — Measure CS tickets handled per FTE and reduction in average claim settlement days.
 - Protect — Human claim adjusters approve all payout settlements above deterministic threshold limits.
 
 [KPIs by role](https://thinkingforward.ai/logistics-supply-chain/kpis.md) · [Pilot economics](https://thinkingforward.ai/logistics-supply-chain/value-case.md)

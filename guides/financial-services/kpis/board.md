@@ -16,7 +16,6 @@ False alarms from transaction monitoring leave analysts with a backlog of repeti
 
 - Owner — Chief Compliance Officer / MLRO
 - Track — False-positive rate & cost per alert
-- Verify — Count reduced BPO/contractor compliance spend and avoided headcount growth after MRM sign-off.
 - Protect — Validate recall against known cases before rollout and retain immutable audit logs.
 
 ### [P&C claims triage, leakage & STP](https://thinkingforward.ai/financial-services/claims-stp.md)
@@ -25,7 +24,6 @@ Manual FNOL intake and unverified repair invoices lengthen claim cycles while pa
 
 - Owner — Chief Claims Officer
 - Track — Loss ratio & LAE
-- Verify — Compare average indemnity cost, leakage recoveries and adjuster LAE per claim against control cohorts.
 - Protect — Policyholder fairness, transparent human escalation on disputed estimates and anti-fraud audit trails.
 
 ### [Legacy core code modernisation & QA](https://thinkingforward.ai/financial-services/core-modernization.md)
@@ -34,7 +32,6 @@ Undocumented COBOL and PL/I logic makes it hard to change core systems and test 
 
 - Owner — CIO / Head of Core Engineering
 - Track — IT Change-the-Bank velocity
-- Verify — Measure verified story-point delivery cost, external contractor reductions and zero increase in production incidents.
 - Protect — Zero unreviewed AI code merged to production, deterministic regression equivalence tests and strict release-change controls.
 
 [KPIs by role](https://thinkingforward.ai/financial-services/kpis.md) · [Pilot economics](https://thinkingforward.ai/financial-services/value-case.md)

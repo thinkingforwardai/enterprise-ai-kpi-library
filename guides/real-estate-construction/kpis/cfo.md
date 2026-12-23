@@ -2,17 +2,17 @@
 
 ## Measures to review
 
-- **Reopened defects** — Reopened defects divided by completed items. Inspect merged candidates and sample incorrectly grouped defects.
-- **Missing handover files** — Required files without a valid revision divided by required files. Check document status against signed handover sheets.
-- **Allocation corrections** — Corrected lines divided by reviewed lines. Tie changes to approved allocations and ledger reversals.
+- **Reopened defects** — Reopened defects divided by completed items.
+- **Missing handover files** — Required files without a valid revision divided by required files.
+- **Allocation corrections** — Corrected lines divided by reviewed lines.
 
 ### Handover manager
 
 Never close a defect automatically. Retain every original inspection.
 
-- **Reopened defects** — Reopened defects divided by completed items. Inspect merged candidates and sample incorrectly grouped defects. Improve on the matched baseline without extra exceptions. (Weekly during the pilot)
-- **Missing handover files** — Required files without a valid revision divided by required files. Check document status against signed handover sheets. Improve on the matched baseline without extra exceptions. (Weekly during the pilot)
-- **Allocation corrections** — Corrected lines divided by reviewed lines. Tie changes to approved allocations and ledger reversals. Improve on the matched baseline without extra exceptions. (Weekly during the pilot)
+- **Reopened defects** — Reopened defects divided by completed items. Improve on the matched baseline without extra exceptions. (Weekly during the pilot)
+- **Missing handover files** — Required files without a valid revision divided by required files. Improve on the matched baseline without extra exceptions. (Weekly during the pilot)
+- **Allocation corrections** — Corrected lines divided by reviewed lines. Improve on the matched baseline without extra exceptions. (Weekly during the pilot)
 
 ## Which decisions could change these measures?
 
@@ -24,7 +24,6 @@ The same defect is logged by several inspectors with different descriptions.
 
 - Owner — Handover manager
 - Track — Reopened defects divided by completed items
-- Verify — Inspect merged candidates and sample incorrectly grouped defects.
 - Protect — Never close a defect automatically. Retain every original inspection.
 
 ### [Handover files](https://thinkingforward.ai/real-estate-construction/handover-files.md)
@@ -33,7 +32,6 @@ Asset warranties and manuals are missing at practical completion.
 
 - Owner — Document controller
 - Track — Required files without a valid revision divided by required files
-- Verify — Check document status against signed handover sheets.
 - Protect — An unmatched asset goes to the package lead. Do not sign off completion.
 
 ### [Service charge audit](https://thinkingforward.ai/real-estate-construction/service-charges.md)
@@ -42,7 +40,6 @@ Costs can be allocated to the wrong building or accounting period.
 
 - Owner — Property accountant
 - Track — Corrected lines divided by reviewed lines
-- Verify — Tie changes to approved allocations and ledger reversals.
 - Protect — Disputed splits go to finance. Do not invoice occupants.
 
 [KPIs by role](https://thinkingforward.ai/real-estate-construction/kpis.md) · [Pilot economics](https://thinkingforward.ai/real-estate-construction/value-case.md)

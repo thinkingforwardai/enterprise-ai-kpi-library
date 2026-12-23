@@ -24,7 +24,6 @@ Supplier offers use different metal indices, freight terms and machining assumpt
 
 - Owner — Procurement director
 - Track — Purchase price variance
-- Verify — Match equivalent-part invoices after freight and rebates. Count the margin benefit when those materials enter production.
 - Protect — Supplier quality and delivery. A cheaper offer must match grade, machining content, freight and commercial terms.
 
 [KPIs by role](https://thinkingforward.ai/manufacturing/kpis.md) · [Pilot economics](https://thinkingforward.ai/manufacturing/value-case.md)

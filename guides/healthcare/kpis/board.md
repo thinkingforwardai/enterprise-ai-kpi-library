@@ -15,7 +15,6 @@ Manual chart coding lags behind discharges, inflating DNFB days while missing sp
 
 - Owner — VP Revenue Cycle
 - Track — Denial rate & net revenue capture
-- Verify — Compare specialty denial rates, DNFB days and net collected cash per encounter against non-pilot specialties.
 - Protect — Anti-upcoding compliance (mandatory verbatim text span per code) and HIPAA/GDPR Article 9 zero-retention VPC.
 
 ### [Ambient clinical documentation](https://thinkingforward.ai/healthcare/ambient-scribe.md)
@@ -24,7 +23,6 @@ Clinicians spend hours charting during and after clinics, driving exhaustion, de
 
 - Owner — Chief Medical Information Officer
 - Track — Documentation time & after-hours work
-- Verify — Separate physician hours saved (capacity/retention) from cash captured via higher visit volume or lower coding denials.
 - Protect — Patient audio zero-retention, local-language clinical accuracy and mandatory physician co-signature.
 
 ### [OR block scheduling & turnover](https://thinkingforward.ai/healthcare/or-scheduling.md)
@@ -33,7 +31,6 @@ Static procedure estimates create unpredictable overruns and idle unused surgeon
 
 - Owner — VP Surgical Services
 - Track — OR prime-time utilisation
-- Verify — Measure incremental completed surgical cases at net contribution margin minus any incremental overtime.
 - Protect — Transparent, policy-governed surgeon scorecards and emergency add-on theatre reserve rules.
 
 [KPIs by role](https://thinkingforward.ai/healthcare/kpis.md) · [Pilot economics](https://thinkingforward.ai/healthcare/value-case.md)

@@ -141,29 +141,29 @@ Professional Services,coo,Fixed-fee realization %,Fixed fee billed / standard ti
 Professional Services,coo,Citation accuracy rate,Verified citations / total generated references. 100% verified prior to client release (Per deliverable),https://thinkingforward.ai/professional-services/kpis/coo.md
 Professional Services,coo,Chargeable utilisation %,Chargeable hours / available capacity hours. +2–5 pp utilisation uplift (Monthly),https://thinkingforward.ai/professional-services/kpis/coo.md
 Professional Services,coo,GL population audit coverage,Automated tested entries / total GL lines. 100% population anomaly screening (Per engagement),https://thinkingforward.ai/professional-services/kpis/coo.md
-Telecommunications,cfo,Unresolved charge value,Sum of disputed amounts per billing period. Reconcile confirmed corrections with partner settlements.,https://thinkingforward.ai/telecommunications/kpis/cfo.md
-Telecommunications,cfo,Reopened disputes,Reopened cases divided by closed disputes. Compare repeat contacts for matched dispute categories.,https://thinkingforward.ai/telecommunications/kpis/cfo.md
-Telecommunications,cfo,Energy intensity,Metered kWh divided by delivered GB. Check like-for-like sites and invoices after approved work.,https://thinkingforward.ai/telecommunications/kpis/cfo.md
-Telecommunications,coo,Minutes to identify the fault,Median minutes from first alarm to verified fault. Compare with resolved incidents and count missed priority sites.,https://thinkingforward.ai/telecommunications/kpis/coo.md
-Telecommunications,coo,Repeat visits per repair,Return visits divided by repairs. Reconcile visit IDs with closed jobs by equipment type.,https://thinkingforward.ai/telecommunications/kpis/coo.md
-Telecommunications,coo,Order recovery time,Median hours from blockage to recovery. Check elapsed time and repeat failures for the same product.,https://thinkingforward.ai/telecommunications/kpis/coo.md
-Telecommunications,coo,Failed installation rate,Failed visits divided by scheduled visits. Match cancellations to access records and count false blocks.,https://thinkingforward.ai/telecommunications/kpis/coo.md
-Telecommunications,cto,Order recovery time,Median hours from blockage to recovery. Check elapsed time and repeat failures for the same product.,https://thinkingforward.ai/telecommunications/kpis/cto.md
-Telecommunications,cto,Transfer rate,Transferred contacts divided by all contacts. Audit incorrect routing by language and product.,https://thinkingforward.ai/telecommunications/kpis/cto.md
-Telecommunications,cto,Forecast error,Absolute load error divided by observed nonzero load. Backtest against later busy hours and the current planning rule.,https://thinkingforward.ai/telecommunications/kpis/cto.md
-Telecommunications,risk,Minutes to identify the fault,Median minutes from first alarm to verified fault. Compare with resolved incidents and count missed priority sites.,https://thinkingforward.ai/telecommunications/kpis/risk.md
-Telecommunications,risk,Reopened disputes,Reopened cases divided by closed disputes. Compare repeat contacts for matched dispute categories.,https://thinkingforward.ai/telecommunications/kpis/risk.md
-Telecommunications,risk,Review minutes per claim,Total review minutes divided by claims. Recompute sampled windows against approved service records.,https://thinkingforward.ai/telecommunications/kpis/risk.md
-Real Estate & Construction,cfo,Reopened defects,Reopened defects divided by completed items. Inspect merged candidates and sample incorrectly grouped defects.,https://thinkingforward.ai/real-estate-construction/kpis/cfo.md
-Real Estate & Construction,cfo,Missing handover files,Required files without a valid revision divided by required files. Check document status against signed handover sheets.,https://thinkingforward.ai/real-estate-construction/kpis/cfo.md
-Real Estate & Construction,cfo,Allocation corrections,Corrected lines divided by reviewed lines. Tie changes to approved allocations and ledger reversals.,https://thinkingforward.ai/real-estate-construction/kpis/cfo.md
-Real Estate & Construction,coo,Review time per variation,Median working hours to a documented recommendation. Reprice a sample against signed rates and count missed revisions.,https://thinkingforward.ai/real-estate-construction/kpis/coo.md
-Real Estate & Construction,coo,Overdue RFIs,Open requests past due divided by open requests. Check assignment accuracy and overdue counts by work package.,https://thinkingforward.ai/real-estate-construction/kpis/coo.md
-Real Estate & Construction,coo,Unresolved exclusions,Unresolved exclusions divided by scope lines. Compare with the buyer’s signed comparison sheet.,https://thinkingforward.ai/real-estate-construction/kpis/coo.md
-Real Estate & Construction,coo,Duplicate claim value,Sum of confirmed overlapping amounts. Trace reviewed lines to prior certificates and final adjustments.,https://thinkingforward.ai/real-estate-construction/kpis/coo.md
-Real Estate & Construction,cto,Unresolved exclusions,Unresolved exclusions divided by scope lines. Compare with the buyer’s signed comparison sheet.,https://thinkingforward.ai/real-estate-construction/kpis/cto.md
-Real Estate & Construction,cto,Rent roll discrepancies,Confirmed differences per reviewed lease. Reconcile each change with signed amendments and accepted entries.,https://thinkingforward.ai/real-estate-construction/kpis/cto.md
-Real Estate & Construction,cto,Repeat work orders,Repeat jobs per asset and issue. Compare closed orders with repeat visits and missed urgent tickets.,https://thinkingforward.ai/real-estate-construction/kpis/cto.md
-Real Estate & Construction,risk,Review time per variation,Median working hours to a documented recommendation. Reprice a sample against signed rates and count missed revisions.,https://thinkingforward.ai/real-estate-construction/kpis/risk.md
-Real Estate & Construction,risk,Missing handover files,Required files without a valid revision divided by required files. Check document status against signed handover sheets.,https://thinkingforward.ai/real-estate-construction/kpis/risk.md
-Real Estate & Construction,risk,Missed review deadlines,Late reviews divided by due reviews. Compare reminders with owner-verified deadlines.,https://thinkingforward.ai/real-estate-construction/kpis/risk.md
+Telecommunications,cfo,Unresolved charge value,Sum of disputed amounts per billing period.,https://thinkingforward.ai/telecommunications/kpis/cfo.md
+Telecommunications,cfo,Reopened disputes,Reopened cases divided by closed disputes.,https://thinkingforward.ai/telecommunications/kpis/cfo.md
+Telecommunications,cfo,Energy intensity,Metered kWh divided by delivered GB.,https://thinkingforward.ai/telecommunications/kpis/cfo.md
+Telecommunications,coo,Minutes to identify the fault,Median minutes from first alarm to verified fault.,https://thinkingforward.ai/telecommunications/kpis/coo.md
+Telecommunications,coo,Repeat visits per repair,Return visits divided by repairs.,https://thinkingforward.ai/telecommunications/kpis/coo.md
+Telecommunications,coo,Order recovery time,Median hours from blockage to recovery.,https://thinkingforward.ai/telecommunications/kpis/coo.md
+Telecommunications,coo,Failed installation rate,Failed visits divided by scheduled visits.,https://thinkingforward.ai/telecommunications/kpis/coo.md
+Telecommunications,cto,Order recovery time,Median hours from blockage to recovery.,https://thinkingforward.ai/telecommunications/kpis/cto.md
+Telecommunications,cto,Transfer rate,Transferred contacts divided by all contacts.,https://thinkingforward.ai/telecommunications/kpis/cto.md
+Telecommunications,cto,Forecast error,Absolute load error divided by observed nonzero load.,https://thinkingforward.ai/telecommunications/kpis/cto.md
+Telecommunications,risk,Minutes to identify the fault,Median minutes from first alarm to verified fault.,https://thinkingforward.ai/telecommunications/kpis/risk.md
+Telecommunications,risk,Reopened disputes,Reopened cases divided by closed disputes.,https://thinkingforward.ai/telecommunications/kpis/risk.md
+Telecommunications,risk,Review minutes per claim,Total review minutes divided by claims.,https://thinkingforward.ai/telecommunications/kpis/risk.md
+Real Estate & Construction,cfo,Reopened defects,Reopened defects divided by completed items.,https://thinkingforward.ai/real-estate-construction/kpis/cfo.md
+Real Estate & Construction,cfo,Missing handover files,Required files without a valid revision divided by required files.,https://thinkingforward.ai/real-estate-construction/kpis/cfo.md
+Real Estate & Construction,cfo,Allocation corrections,Corrected lines divided by reviewed lines.,https://thinkingforward.ai/real-estate-construction/kpis/cfo.md
+Real Estate & Construction,coo,Review time per variation,Median working hours to a documented recommendation.,https://thinkingforward.ai/real-estate-construction/kpis/coo.md
+Real Estate & Construction,coo,Overdue RFIs,Open requests past due divided by open requests.,https://thinkingforward.ai/real-estate-construction/kpis/coo.md
+Real Estate & Construction,coo,Unresolved exclusions,Unresolved exclusions divided by scope lines.,https://thinkingforward.ai/real-estate-construction/kpis/coo.md
+Real Estate & Construction,coo,Duplicate claim value,Sum of confirmed overlapping amounts.,https://thinkingforward.ai/real-estate-construction/kpis/coo.md
+Real Estate & Construction,cto,Unresolved exclusions,Unresolved exclusions divided by scope lines.,https://thinkingforward.ai/real-estate-construction/kpis/cto.md
+Real Estate & Construction,cto,Rent roll discrepancies,Confirmed differences per reviewed lease.,https://thinkingforward.ai/real-estate-construction/kpis/cto.md
+Real Estate & Construction,cto,Repeat work orders,Repeat jobs per asset and issue.,https://thinkingforward.ai/real-estate-construction/kpis/cto.md
+Real Estate & Construction,risk,Review time per variation,Median working hours to a documented recommendation.,https://thinkingforward.ai/real-estate-construction/kpis/risk.md
+Real Estate & Construction,risk,Missing handover files,Required files without a valid revision divided by required files.,https://thinkingforward.ai/real-estate-construction/kpis/risk.md
+Real Estate & Construction,risk,Missed review deadlines,Late reviews divided by due reviews.,https://thinkingforward.ai/real-estate-construction/kpis/risk.md

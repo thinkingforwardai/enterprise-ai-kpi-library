@@ -30,7 +30,6 @@ Static carrier ETAs hide port congestion and transit delays until container free
 
 - Owner — Head of Control Tower
 - Track — D&D spend & OTIF delivery %
-- Verify — Reconcile monthly carrier detention/demurrage invoices and retail OTIF chargebacks pre vs post.
 - Protect — Alert throttling so control-tower teams only see actionable exceptions above agreed delay thresholds.
 
 ### [Dynamic spot & tender pricing engine](https://thinkingforward.ai/logistics-supply-chain/spot-pricing.md)
@@ -39,7 +38,6 @@ Slow manual quoting loses profitable spot loads while static spreadsheets underp
 
 - Owner — VP Commercial / Pricing
 - Track — Spot gross margin % & quote win rate
-- Verify — Measure realised gross margin % and quote-to-close conversion on priced lanes vs control lanes.
 - Protect — Hard deterministic minimum-margin floors and commercial manager approval on strategic contract bids.
 
 ### [Customs IDP & automated freight audit](https://thinkingforward.ai/logistics-supply-chain/customs-freight-audit.md)
@@ -48,7 +46,6 @@ Re-entering invoice and shipment data slows clearance and makes billing discrepa
 
 - Owner — Head of Customs / Freight AP
 - Track — Clearance cycle time & recovered overcharges
-- Verify — Count verified carrier credit notes collected and brokerage FTE hours reallocated.
 - Protect — Licensed customs broker approval for flagged HS/dual-use items; deterministic math for invoice variance checks.
 
 ### [Carrier tender & performance scoring](https://thinkingforward.ai/logistics-supply-chain/carrier-selection.md)
@@ -57,7 +54,6 @@ Static routing guides tender loads to cheapest paper-rate carriers who reject te
 
 - Owner — Head of Freight Procurement
 - Track — Primary tender acceptance % & freight/unit
-- Verify — Track primary tender acceptance rate and total freight cost per shipment vs prior quarter.
 - Protect — Respect contractual minimum volume commitments and approved carrier safety ratings.
 
 [KPIs by role](https://thinkingforward.ai/logistics-supply-chain/kpis.md) · [Pilot economics](https://thinkingforward.ai/logistics-supply-chain/value-case.md)

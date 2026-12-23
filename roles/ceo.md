@@ -10,11 +10,11 @@ Illustrative planning example. Verify assumptions, timing and thresholds against
 - **Revenue growth** — (Revenue current ÷ revenue comparable prior period − 1) × 100. Rises when additional orders reach customers at the agreed price. (Monthly · GL)
 - **Free cash flow** — Operating cash flow − cash capital expenditure. Rises during the stock drawdown while complete deliveries hold. (Monthly · GL, Treasury)
 
-- [Should-cost analytics](https://thinkingforward.ai/manufacturing/purchasing.md) — Match equivalent-part invoices after freight and rebates. Count the margin benefit when those materials enter production.
-- [Root-cause analysis](https://thinkingforward.ai/manufacturing/quality.md) — Compare subsequent matched lots. Deduct sorting costs and recovery credits, and count the same avoided loss only once.
-- [Quote automation](https://thinkingforward.ai/manufacturing/quoting.md) — Track quote turnaround, closed-bid win rate and margin. Recognise additional value when won orders are shipped.
-- [Energy optimisation](https://thinkingforward.ai/manufacturing/energy.md) — Price the measured kWh reduction using the variable tariff at comparable output. Record one saving for the circuit and period.
-- [AI visual inspection](https://thinkingforward.ai/manufacturing/inspection.md) — Deduct false rejects and extra sorting from the scrap cost avoided. Separate these losses from root-cause analysis savings.
+- [Should-cost analytics](https://thinkingforward.ai/manufacturing/purchasing.md)
+- [Root-cause analysis](https://thinkingforward.ai/manufacturing/quality.md)
+- [Quote automation](https://thinkingforward.ai/manufacturing/quoting.md)
+- [Energy optimisation](https://thinkingforward.ai/manufacturing/energy.md)
+- [AI visual inspection](https://thinkingforward.ai/manufacturing/inspection.md)
 
 ## Retail & E-Commerce · [CEO & Board](https://thinkingforward.ai/retail-ecommerce/kpis/board.md)
 
@@ -22,9 +22,9 @@ Illustrative planning example. Verify assumptions, timing and thresholds against
 - **Like-for-like (LFL) sales growth** — Comparable store and digital sales growth excluding new store openings.
 - **Return on capital employed (ROCE)** — Operating profit relative to store assets and working capital tied in inventory.
 
-- [Dynamic markdown optimisation](https://thinkingforward.ai/retail-ecommerce/markdowns.md) — Compare realized gross margin dollars and residual stock value against matched control stores after full-price and clearance periods.
-- [Demand forecasting & replenishment](https://thinkingforward.ai/retail-ecommerce/replenishment.md) — Count working-capital reduction as one-time cash release; count OOS sales recovery at net contribution margin.
-- [Localized assortment & clustering](https://thinkingforward.ai/retail-ecommerce/assortment.md) — Compare LFL sales, gross margin per linear metre and slow-mover write-offs against unchanged control clusters.
+- [Dynamic markdown optimisation](https://thinkingforward.ai/retail-ecommerce/markdowns.md)
+- [Demand forecasting & replenishment](https://thinkingforward.ai/retail-ecommerce/replenishment.md)
+- [Localized assortment & clustering](https://thinkingforward.ai/retail-ecommerce/assortment.md)
 
 ## Financial Services · [CEO & Board](https://thinkingforward.ai/financial-services/kpis/board.md)
 
@@ -32,18 +32,18 @@ Illustrative planning example. Verify assumptions, timing and thresholds against
 - **Cost-to-income (C/I) ratio** — Operating expenses as a share of net banking or underwriting income.
 - **CET1 & capital adequacy ratio** — Capital adequacy headroom under central-bank supervisory stress and RWA rules.
 
-- [AML alert triage & narrative prep](https://thinkingforward.ai/financial-services/aml-triage.md) — Count reduced BPO/contractor compliance spend and avoided headcount growth after MRM sign-off.
-- [P&C claims triage, leakage & STP](https://thinkingforward.ai/financial-services/claims-stp.md) — Compare average indemnity cost, leakage recoveries and adjuster LAE per claim against control cohorts.
-- [Legacy core code modernisation & QA](https://thinkingforward.ai/financial-services/core-modernization.md) — Measure verified story-point delivery cost, external contractor reductions and zero increase in production incidents.
+- [AML alert triage & narrative prep](https://thinkingforward.ai/financial-services/aml-triage.md)
+- [P&C claims triage, leakage & STP](https://thinkingforward.ai/financial-services/claims-stp.md)
+- [Legacy core code modernisation & QA](https://thinkingforward.ai/financial-services/core-modernization.md)
 
 ## Healthcare · [CEO & Board](https://thinkingforward.ai/healthcare/kpis/board.md)
 
 - **Net operating margin (%)** — Hospital operating surplus as a percentage of net patient service revenue.
 - **Clinician & nurse turnover** — Annual voluntary attrition across physicians and registered nurses.
 
-- [Autonomous mid-cycle medical coding](https://thinkingforward.ai/healthcare/medical-coding.md) — Compare specialty denial rates, DNFB days and net collected cash per encounter against non-pilot specialties.
-- [Ambient clinical documentation](https://thinkingforward.ai/healthcare/ambient-scribe.md) — Separate physician hours saved (capacity/retention) from cash captured via higher visit volume or lower coding denials.
-- [OR block scheduling & turnover](https://thinkingforward.ai/healthcare/or-scheduling.md) — Measure incremental completed surgical cases at net contribution margin minus any incremental overtime.
+- [Autonomous mid-cycle medical coding](https://thinkingforward.ai/healthcare/medical-coding.md)
+- [Ambient clinical documentation](https://thinkingforward.ai/healthcare/ambient-scribe.md)
+- [OR block scheduling & turnover](https://thinkingforward.ai/healthcare/or-scheduling.md)
 
 ## Energy & Utilities · [Chief Executive Officer](https://thinkingforward.ai/energy-utilities/kpis/ceo.md)
 
@@ -51,10 +51,10 @@ Illustrative planning example. Verify assumptions, timing and thresholds against
 - **Regulatory SAIDI / reliability compliance** — Meeting national regulator continuity benchmarks without punitive tariff clawbacks.
 - **Energy transition execution speed** — Connecting renewable, BESS and EV load without multi-year engineering bottlenecks.
 
-- [Generation & transformer PdM](https://thinkingforward.ai/energy-utilities/generation-pdm.md) — Compare forced outage hours and emergency maintenance spend against matched control units.
-- [Grid vegetation & SAIDI risk prediction](https://thinkingforward.ai/energy-utilities/grid-reliability.md) — Measure weather-normalised feeder outage frequency and contractor spend per km trimmed.
-- [Probabilistic RES & load forecasting](https://thinkingforward.ai/energy-utilities/res-forecasting.md) — Reconcile realised €/MWh imbalance cost directly against TSO settlement statements.
-- [Multi-agent utility CX & billing ops](https://thinkingforward.ai/energy-utilities/utility-cx-agents.md) — Verify average handle time, repeat-contact rate and contact-centre staffing savings.
+- [Generation & transformer PdM](https://thinkingforward.ai/energy-utilities/generation-pdm.md)
+- [Grid vegetation & SAIDI risk prediction](https://thinkingforward.ai/energy-utilities/grid-reliability.md)
+- [Probabilistic RES & load forecasting](https://thinkingforward.ai/energy-utilities/res-forecasting.md)
+- [Multi-agent utility CX & billing ops](https://thinkingforward.ai/energy-utilities/utility-cx-agents.md)
 
 ## Logistics & Supply Chain · [Chief Executive Officer](https://thinkingforward.ai/logistics-supply-chain/kpis/ceo.md)
 
@@ -62,10 +62,10 @@ Illustrative planning example. Verify assumptions, timing and thresholds against
 - **Enterprise shipper retention & OTIF** — On-time in-full service reliability driving contract renewals.
 - **Network asset utilisation** — Revenue generated per tractor, container and square metre of DC space.
 
-- [Dynamic routing & backhaul optimisation](https://thinkingforward.ai/logistics-supply-chain/dynamic-routing.md) — Compare realised cost per ton-km and subcontracted carrier spend on pilot corridors vs matched baseline lanes.
-- [Predictive ETA & detention control tower](https://thinkingforward.ai/logistics-supply-chain/control-tower-eta.md) — Reconcile monthly carrier detention/demurrage invoices and retail OTIF chargebacks pre vs post.
-- [Dynamic spot & tender pricing engine](https://thinkingforward.ai/logistics-supply-chain/spot-pricing.md) — Measure realised gross margin % and quote-to-close conversion on priced lanes vs control lanes.
-- [Dynamic DC slotting & wave optimisation](https://thinkingforward.ai/logistics-supply-chain/warehouse-slotting.md) — Measure picks per paid labour hour and temporary agency staffing bills against prior-year peak.
+- [Dynamic routing & backhaul optimisation](https://thinkingforward.ai/logistics-supply-chain/dynamic-routing.md)
+- [Predictive ETA & detention control tower](https://thinkingforward.ai/logistics-supply-chain/control-tower-eta.md)
+- [Dynamic spot & tender pricing engine](https://thinkingforward.ai/logistics-supply-chain/spot-pricing.md)
+- [Dynamic DC slotting & wave optimisation](https://thinkingforward.ai/logistics-supply-chain/warehouse-slotting.md)
 
 ## Professional Services · [Managing Partner / CEO](https://thinkingforward.ai/professional-services/kpis/ceo.md)
 
@@ -73,10 +73,10 @@ Illustrative planning example. Verify assumptions, timing and thresholds against
 - **Revenue per fee-earner & win rate** — Commercial growth driven by faster high-conviction pitches and fixed-fee capacity.
 - **Strategic AI readiness (top-tier maturity)** — Moving from ad-hoc individual tool use to governed, firm-wide commercial workflows.
 
-- [M&A VDR extraction & contract due diligence](https://thinkingforward.ai/professional-services/vdr-due-diligence.md) — Compare engagement realization %, associate hours per 1,000 pages and partner review rework against historical deals.
-- [RFP, pitch & credential assembly engine](https://thinkingforward.ai/professional-services/rfp-proposals.md) — Track partner non-billable BD hours saved per bid and rolling 6-month tender conversion rate.
-- [Contemporaneous time capture & OCG billing audit](https://thinkingforward.ai/professional-services/time-billing-ocg.md) — Reconcile monthly e-billing appeal write-offs and average days from month-end to cash collected.
-- [Fixed-fee scoping & margin forecasting](https://thinkingforward.ai/professional-services/engagement-pricing.md) — Compare budget-to-actual realization on model-scoped matters against prior-year fixed-fee baselines.
+- [M&A VDR extraction & contract due diligence](https://thinkingforward.ai/professional-services/vdr-due-diligence.md)
+- [RFP, pitch & credential assembly engine](https://thinkingforward.ai/professional-services/rfp-proposals.md)
+- [Contemporaneous time capture & OCG billing audit](https://thinkingforward.ai/professional-services/time-billing-ocg.md)
+- [Fixed-fee scoping & margin forecasting](https://thinkingforward.ai/professional-services/engagement-pricing.md)
 
 ## Source and project contact
 

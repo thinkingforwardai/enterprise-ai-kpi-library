@@ -16,7 +16,6 @@ Blanket end-of-season percentage cuts discount strong styles unnecessarily while
 
 - Owner — Head of Pricing / Chief Merchant
 - Track — Gross margin after markdowns
-- Verify — Compare realized gross margin dollars and residual stock value against matched control stores after full-price and clearance periods.
 - Protect — EU Omnibus 30-day lowest prior price compliance, brand price perception and contractual MAP floors.
 
 ### [Demand forecasting & replenishment](https://thinkingforward.ai/retail-ecommerce/replenishment.md)
@@ -25,7 +24,6 @@ Static ERP min/max rules and spreadsheet overrides leave bestsellers out of stoc
 
 - Owner — VP Supply Chain
 - Track — On-shelf availability & DIO
-- Verify — Count working-capital reduction as one-time cash release; count OOS sales recovery at net contribution margin.
 - Protect — Phantom-inventory accuracy and planner override governance so manual edits do not degrade WAPE.
 
 ### [Localized assortment & clustering](https://thinkingforward.ai/retail-ecommerce/assortment.md)
@@ -34,7 +32,6 @@ Chain-wide range templates force urban convenience stores and suburban flagships
 
 - Owner — Head of Merchandising
 - Track — Sales per square metre
-- Verify — Compare LFL sales, gross margin per linear metre and slow-mover write-offs against unchanged control clusters.
 - Protect — Supplier minimum order quantities (MOQs) and distribution-centre slotting complexity.
 
 [KPIs by role](https://thinkingforward.ai/retail-ecommerce/kpis.md) · [Pilot economics](https://thinkingforward.ai/retail-ecommerce/value-case.md)

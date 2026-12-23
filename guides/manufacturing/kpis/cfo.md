@@ -19,7 +19,6 @@ Supplier offers use different metal indices, freight terms and machining assumpt
 
 - Owner — Procurement director
 - Track — Purchase price variance
-- Verify — Match equivalent-part invoices after freight and rebates. Count the margin benefit when those materials enter production.
 - Protect — Supplier quality and delivery. A cheaper offer must match grade, machining content, freight and commercial terms.
 
 ### [Engineering documentation assistant](https://thinkingforward.ai/manufacturing/engineering.md)
@@ -28,7 +27,6 @@ A customer returns a change pack because evidence is missing. Engineers repeat t
 
 - Owner — Engineering manager
 - Track — Change-pack lead time
-- Verify — Count lower overtime or contractor expense. Freed hours alone do not automatically improve the P&L.
 - Protect — Submission quality. Every signature and record must match the submitted revision.
 
 ### [Inventory optimisation](https://thinkingforward.ai/manufacturing/inventory.md)
@@ -37,7 +35,6 @@ The same buffer rule is used for a slow-moving part and one that often arrives l
 
 - Owner — Supply chain leader
 - Track — Inventory days
-- Verify — Treat lower inventory as cash released once. Only lower paid storage and insurance create recurring operating savings.
 - Protect — On-time, in-full delivery. Include late receipts when calculating replenishment times.
 
 [KPIs by role](https://thinkingforward.ai/manufacturing/kpis.md) · [Pilot economics](https://thinkingforward.ai/manufacturing/value-case.md)

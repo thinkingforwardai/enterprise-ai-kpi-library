@@ -24,7 +24,6 @@ The same buffer rule is used for a slow-moving part and one that often arrives l
 
 - Owner — Supply chain leader
 - Track — Inventory days
-- Verify — Treat lower inventory as cash released once. Only lower paid storage and insurance create recurring operating savings.
 - Protect — On-time, in-full delivery. Include late receipts when calculating replenishment times.
 
 [KPIs by role](https://thinkingforward.ai/manufacturing/kpis.md) · [Pilot economics](https://thinkingforward.ai/manufacturing/value-case.md)

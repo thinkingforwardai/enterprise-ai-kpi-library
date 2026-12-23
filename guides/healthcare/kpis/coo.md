@@ -27,7 +27,6 @@ Static procedure estimates create unpredictable overruns and idle unused surgeon
 
 - Owner — VP Surgical Services
 - Track — OR prime-time utilisation
-- Verify — Measure incremental completed surgical cases at net contribution margin minus any incremental overtime.
 - Protect — Transparent, policy-governed surgeon scorecards and emergency add-on theatre reserve rules.
 
 ### [Inpatient ALOS & discharge prediction](https://thinkingforward.ai/healthcare/bed-capacity.md)
@@ -36,7 +35,6 @@ Discharge tasks start too late, trapping medically ready patients in acute beds 
 
 - Owner — VP Inpatient Operations
 - Track — ALOS & ED boarding hours
-- Verify — Verify ALOS reduction alongside stable/lower 30-day readmissions and incremental accepted inpatient admissions.
 - Protect — Clinical discharge authority remains strictly with attending physicians; monitor 30-day readmissions closely.
 
 ### [Outpatient no-show & dynamic backfill](https://thinkingforward.ai/healthcare/no-show.md)
@@ -45,7 +43,6 @@ Missed outpatient appointments waste expensive specialist clinic time while new 
 
 - Owner — Ambulatory Operations Director
 - Track — Clinic slot utilisation & wait days
-- Verify — Count incremental completed outpatient visits at net average reimbursement per clinic session.
 - Protect — Fair access (never systematically penalise vulnerable cohorts) and clinician overbooking comfort caps.
 
 [KPIs by role](https://thinkingforward.ai/healthcare/kpis.md) · [Pilot economics](https://thinkingforward.ai/healthcare/value-case.md)

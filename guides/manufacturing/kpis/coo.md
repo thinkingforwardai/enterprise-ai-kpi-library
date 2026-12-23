@@ -23,7 +23,6 @@ Another lot fails for a familiar reason. Quality reopens the complaint and produ
 
 - Owner — Production manager
 - Track — Scrap rate
-- Verify — Compare subsequent matched lots. Deduct sorting costs and recovery credits, and count the same avoided loss only once.
 - Protect — Customer quality. Fewer scrapped parts must not create extra rework or customer complaints.
 
 ### [Energy optimisation](https://thinkingforward.ai/manufacturing/energy.md)
@@ -32,7 +31,6 @@ Compressors run unloaded during shift changes while the team still needs to prot
 
 - Owner — Energy manager
 - Track — Energy intensity
-- Verify — Price the measured kWh reduction using the variable tariff at comparable output. Record one saving for the circuit and period.
 - Protect — Minimum pressure and production output. A shared meter must not hide another line’s demand.
 
 ### [Predictive maintenance](https://thinkingforward.ai/manufacturing/maintenance.md)
@@ -41,7 +39,6 @@ A bearing stops a constrained machine mid-run. The crew waits for a spare while 
 
 - Owner — Maintenance manager
 - Track — Equipment availability
-- Verify — Count recovered hours only when they produce accepted shipments or reduce paid shifts. Deduct running and support costs.
 - Protect — Safe repair procedures. A technician must confirm each warning before taking action.
 
 ### [Production scheduling](https://thinkingforward.ai/manufacturing/scheduling.md)
@@ -50,7 +47,6 @@ A rush job is inserted between incompatible colours. An extra clean consumes par
 
 - Owner — Production manager
 - Track — Changeover duration
-- Verify — Match shorter transitions to actual overtime or subcontract costs avoided. Check that the delivery schedule still holds.
 - Protect — Delivery commitments and mandatory clean-downs. This application uses optimisation, not AI.
 
 [KPIs by role](https://thinkingforward.ai/manufacturing/kpis.md) · [Pilot economics](https://thinkingforward.ai/manufacturing/value-case.md)

@@ -16,7 +16,6 @@ Trucks return empty while dispatchers pay subcontractors to carry loads on nearb
 
 - Owner — VP Transport Operations
 - Track — Empty-mile % & cost per ton-km
-- Verify — Compare realised cost per ton-km and subcontracted carrier spend on pilot corridors vs matched baseline lanes.
 - Protect — Hard regulatory constraints for driving/rest hours, hazmat compatibility and customer dock windows.
 
 ### [Predictive ETA & detention control tower](https://thinkingforward.ai/logistics-supply-chain/control-tower-eta.md)
@@ -25,7 +24,6 @@ Static carrier ETAs hide port congestion and transit delays until container free
 
 - Owner — Head of Control Tower
 - Track — D&D spend & OTIF delivery %
-- Verify — Reconcile monthly carrier detention/demurrage invoices and retail OTIF chargebacks pre vs post.
 - Protect — Alert throttling so control-tower teams only see actionable exceptions above agreed delay thresholds.
 
 ### [Dynamic spot & tender pricing engine](https://thinkingforward.ai/logistics-supply-chain/spot-pricing.md)
@@ -34,7 +32,6 @@ Slow manual quoting loses profitable spot loads while static spreadsheets underp
 
 - Owner — VP Commercial / Pricing
 - Track — Spot gross margin % & quote win rate
-- Verify — Measure realised gross margin % and quote-to-close conversion on priced lanes vs control lanes.
 - Protect — Hard deterministic minimum-margin floors and commercial manager approval on strategic contract bids.
 
 ### [Dynamic DC slotting & wave optimisation](https://thinkingforward.ai/logistics-supply-chain/warehouse-slotting.md)
@@ -43,7 +40,6 @@ Poorly placed stock increases walking time for pickers and can delay packing.
 
 - Owner — Director of Distribution Centres
 - Track — Lines/labour hour & warehouse cost/order
-- Verify — Measure picks per paid labour hour and temporary agency staffing bills against prior-year peak.
 - Protect — Enforce ergonomic weight/height rules, hazmat segregation and zero disruption to live peak shifts.
 
 [KPIs by role](https://thinkingforward.ai/logistics-supply-chain/kpis.md) · [Pilot economics](https://thinkingforward.ai/logistics-supply-chain/value-case.md)

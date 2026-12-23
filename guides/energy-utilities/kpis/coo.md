@@ -30,7 +30,6 @@ Unplanned forced outages during high-price periods combine emergency repair bill
 
 - Owner — VP Generation / Asset Management
 - Track — EFOR & maintenance cost per MW
-- Verify — Compare forced outage hours and emergency maintenance spend against matched control units.
 - Protect — Unidirectional OT-to-IT data diode (NIS2/IEC 62443); zero write-back to turbine or relay controls.
 
 ### [Grid vegetation & SAIDI risk prediction](https://thinkingforward.ai/energy-utilities/grid-reliability.md)
@@ -39,7 +38,6 @@ Calendar-based vegetation trimming and manual fault patrols leave fragile spans 
 
 - Owner — Head of Grid Operations
 - Track — SAIDI / SAIFI & vegetation O&M spend
-- Verify — Measure weather-normalised feeder outage frequency and contractor spend per km trimmed.
 - Protect — Field crew safety overrides and full traceability for energy regulator O&M justification.
 
 ### [Computer-vision line & blade inspection](https://thinkingforward.ai/energy-utilities/drone-vision.md)
@@ -48,7 +46,6 @@ Engineers spend thousands of hours reviewing raw drone and helicopter photos of 
 
 - Owner — Head of Asset Inspection
 - Track — Inspection cost per km/MW & defect capture
-- Verify — Measure engineer review hours per 100 km inspected and verified critical defects caught.
 - Protect — Qualified engineers review every Class-1 critical severity flag before generating live-line work orders.
 
 ### [Field-service & crew routing optimisation](https://thinkingforward.ai/energy-utilities/field-dispatch.md)
@@ -57,7 +54,6 @@ Suboptimal daily crew routing and missing spares cause low first-time fix rates,
 
 - Owner — VP Field Operations
 - Track — Jobs per shift & overtime hours
-- Verify — Compare completed jobs per crew-day, fuel/drive miles and contractor overflow invoices.
 - Protect — Hard constraints for working-time directives, switching safety certification and emergency outage overrides.
 
 ### [Thermal heat-rate & combustion advisory](https://thinkingforward.ai/energy-utilities/heat-rate-opt.md)
@@ -66,7 +62,6 @@ Ambient shifts, fouling and load swings push thermal and CHP plants off optimal 
 
 - Owner — Plant Operations Director
 - Track — Net heat rate (kJ/kWh) & EU ETS cost
-- Verify — Measure fuel consumed per net MWh on load- and ambient-normalised operating hours.
 - Protect — Advisory operator display only (open-loop); hard DCS interlocks enforce emission and boiler safety envelopes.
 
 [KPIs by role](https://thinkingforward.ai/energy-utilities/kpis.md) · [Pilot economics](https://thinkingforward.ai/energy-utilities/value-case.md)

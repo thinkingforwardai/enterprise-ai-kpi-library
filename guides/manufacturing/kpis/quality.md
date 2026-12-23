@@ -25,7 +25,6 @@ Another lot fails for a familiar reason. Quality reopens the complaint and produ
 
 - Owner — Production manager
 - Track — Scrap rate
-- Verify — Compare subsequent matched lots. Deduct sorting costs and recovery credits, and count the same avoided loss only once.
 - Protect — Customer quality. Fewer scrapped parts must not create extra rework or customer complaints.
 
 ### [AI visual inspection](https://thinkingforward.ai/manufacturing/inspection.md)
@@ -34,7 +33,6 @@ A scratch is discovered at the final check. The preceding parts now need inspect
 
 - Owner — Quality manager
 - Track — Cost of poor quality
-- Verify — Deduct false rejects and extra sorting from the scrap cost avoided. Separate these losses from root-cause analysis savings.
 - Protect — False rejects and privacy. Test glare on each finish, and frame the inspection on parts.
 
 ### [Yield optimisation](https://thinkingforward.ai/manufacturing/yield.md)
@@ -43,7 +41,6 @@ The lab confirms a missed grade after the adjustment window closes. A complete b
 
 - Owner — Process engineer
 - Track — First-pass yield
-- Verify — Compare batches at fixed feedstock quality. Deduct downgraded-product proceeds and operating costs from the preserved value.
 - Protect — Safe operating limits and independent interlocks. Verify that the result arrives before the correction window closes.
 
 [KPIs by role](https://thinkingforward.ai/manufacturing/kpis.md) · [Pilot economics](https://thinkingforward.ai/manufacturing/value-case.md)

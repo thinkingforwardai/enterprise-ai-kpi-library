@@ -23,7 +23,6 @@ Ballooning virtual data rooms force associates into exhaustive manual document r
 
 - Owner — Head of M&A / Transaction Services
 - Track — Fixed-fee realization % & review hours
-- Verify — Compare engagement realization %, associate hours per 1,000 pages and partner review rework against historical deals.
 - Protect — Zero data retention, strict per-matter data isolation and mandatory senior associate review of all flagged clauses.
 
 ### [Contemporaneous time capture & OCG billing audit](https://thinkingforward.ai/professional-services/time-billing-ocg.md)
@@ -32,7 +31,6 @@ Late time entries and incomplete descriptions can reduce the amount clients appr
 
 - Owner — CFO / Head of Revenue Operations
 - Track — Realization %, OCG deductions & lock-up days
-- Verify — Reconcile monthly e-billing appeal write-offs and average days from month-end to cash collected.
 - Protect — Fee-earners retain sole authority to edit and attest their time entries; strict privacy controls on activity metadata.
 
 ### [Fixed-fee scoping & margin forecasting](https://thinkingforward.ai/professional-services/engagement-pricing.md)
@@ -41,7 +39,6 @@ As AI compresses junior hours, legacy hourly pricing shrinks revenue while poorl
 
 - Owner — Director of Legal/Advisory Pricing
 - Track — Budget-to-actual variance & realization %
-- Verify — Compare budget-to-actual realization on model-scoped matters against prior-year fixed-fee baselines.
 - Protect — Engagement partners approve final commercial fee structures and scope-change triggers.
 
 ### [Global skills matching & bench optimisation](https://thinkingforward.ai/professional-services/resource-staffing.md)
@@ -50,7 +47,6 @@ Informal partner staffing networks leave high-cost specialists sitting on the be
 
 - Owner — Head of Resource Management
 - Track — Chargeable utilisation % & bench cost
-- Verify — Measure chargeable utilisation lift (each +1 pp directly boosts firm EBITDA) and reduction in contractor backfill.
 - Protect — EU AI Act Annex III / HR transparency compliance: advisory matching only, human staffing managers decide.
 
 [KPIs by role](https://thinkingforward.ai/professional-services/kpis.md) · [Pilot economics](https://thinkingforward.ai/professional-services/value-case.md)

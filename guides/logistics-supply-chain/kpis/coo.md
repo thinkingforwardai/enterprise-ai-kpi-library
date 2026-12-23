@@ -30,7 +30,6 @@ Trucks return empty while dispatchers pay subcontractors to carry loads on nearb
 
 - Owner — VP Transport Operations
 - Track — Empty-mile % & cost per ton-km
-- Verify — Compare realised cost per ton-km and subcontracted carrier spend on pilot corridors vs matched baseline lanes.
 - Protect — Hard regulatory constraints for driving/rest hours, hazmat compatibility and customer dock windows.
 
 ### [Dynamic DC slotting & wave optimisation](https://thinkingforward.ai/logistics-supply-chain/warehouse-slotting.md)
@@ -39,7 +38,6 @@ Poorly placed stock increases walking time for pickers and can delay packing.
 
 - Owner — Director of Distribution Centres
 - Track — Lines/labour hour & warehouse cost/order
-- Verify — Measure picks per paid labour hour and temporary agency staffing bills against prior-year peak.
 - Protect — Enforce ergonomic weight/height rules, hazmat segregation and zero disruption to live peak shifts.
 
 ### [Yard & dock appointment optimisation](https://thinkingforward.ai/logistics-supply-chain/yard-dock.md)
@@ -48,7 +46,6 @@ Unbalanced carrier arrival schedules create morning dock gridlock, idle afternoo
 
 - Owner — DC / Yard Operations Manager
 - Track — Average gate-to-gate dwell & detention €
-- Verify — Measure average gate-to-gate minutes and monthly carrier detention claims at the pilot DC.
 - Protect — Manual gate-house override for priority cold-chain or late-cutoff express vehicles.
 
 ### [Fleet telematics predictive maintenance](https://thinkingforward.ai/logistics-supply-chain/fleet-pdm.md)
@@ -57,7 +54,6 @@ Unplanned breakdowns on route incur heavy towing, emergency truck rental and mis
 
 - Owner — VP Fleet Maintenance
 - Track — Roadside VOR rate & maintenance cost/km
-- Verify — Track unplanned roadside breakdowns per 100k km and emergency recovery invoices.
 - Protect — Safety-critical alerts (brakes/steering) bypass batch scheduling for immediate driver stop-work protocols.
 
 ### [Parcel & hub volume forecasting](https://thinkingforward.ai/logistics-supply-chain/network-capacity.md)
@@ -66,7 +62,6 @@ Volatile e-commerce promos and weather spikes cause linehaul under-booking or co
 
 - Owner — Head of Network Planning
 - Track — Volume WAPE & emergency charter cost
-- Verify — Measure reduction in last-minute spot linehaul bookings and sortation overtime hours.
 - Protect — Human network planners retain override authority for unannounced shipper flash sales.
 
 [KPIs by role](https://thinkingforward.ai/logistics-supply-chain/kpis.md) · [Pilot economics](https://thinkingforward.ai/logistics-supply-chain/value-case.md)
